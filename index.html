@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anyely Huelgos · Consultora tecnológica</title>
+<meta name="description" content="Consultora tecnológica para empresas y emprendedores en Colombia. Páginas web, tiendas en Shopify, automatización de procesos, IA aplicada y software a medida. Primero entiendo tu negocio, después propongo lo que te sirve.">
+<meta property="og:title" content="Anyely Huelgos · Consultora tecnológica">
+<meta property="og:description" content="Analizo, desarrollo e implemento soluciones tecnológicas para empresas y emprendedores.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Anyely Huelgos · Consultora tecnológica","description":"Consultoría tecnológica para empresas y emprendedores: páginas web, tiendas en Shopify, automatización de procesos, inteligencia artificial aplicada, software a medida y SEO.","areaServed":["Colombia","Latinoamérica"],"address":{"@type":"PostalAddress","addressLocality":"Neiva","addressRegion":"Huila","addressCountry":"CO"},"founder":{"@type":"Person","name":"Anyely Huelgos","jobTitle":"Consultora tecnológica"},"knowsLanguage":"es","sameAs":["https://www.instagram.com/anyelyhuelgos.dev/","https://www.tiktok.com/@anyely.ugc"]}
+</script>
+<style>
+@font-face{font-family:Imbue;src:url(assets/fonts/Imbue.ttf) format("truetype");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf) format("truetype");font-style:italic;font-display:swap}
+@font-face{font-family:"Cal Sans";src:url(assets/fonts/CalSans-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"DM Sans";src:url(assets/fonts/DMSans.ttf) format("truetype");font-weight:100 1000;font-display:swap}
+:root{--marfil:#f8f2e8;--blanco:#fff;--lila:#ece1f7;--line:#e3d6cf;--ink:#2a0a12;--muted:#6b5459;--vino:#5a1022;--deep:#3d0a17;--rosa:#f0a8cd;
+--display:Imbue,"Bodoni Moda",Didot,Georgia,serif;--accent:"Instrument Serif","Times New Roman",Georgia,serif;--label:"Cal Sans","DM Sans",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--marfil);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.label{font-family:var(--label);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:var(--display);font-weight:560;text-transform:uppercase;letter-spacing:-.005em;margin:0;color:var(--vino)}
+h2{font-size:clamp(40px,6vw,72px);line-height:.98}
+.acc{font-family:var(--accent);font-style:italic;font-weight:400;text-transform:none;color:var(--vino)}
+section{padding:96px 0}
+.btn{cursor:pointer;display:inline-flex;align-items:center;gap:10px;background:var(--vino);color:#fff;text-decoration:none;font-family:var(--label);letter-spacing:.12em;text-transform:uppercase;font-size:14px;padding:16px 24px;border-radius:2px;border:1px solid var(--vino);transition:background .2s}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:transparent;color:var(--vino)}
+.btn.ghost:hover{background:var(--vino);color:#fff}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--vino);outline-offset:3px}
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(248,242,232,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.mono{font-family:var(--display);font-weight:560;font-size:30px;color:var(--vino);text-decoration:none;line-height:1;letter-spacing:-.04em}
+.mono span{color:transparent;-webkit-text-stroke:1px var(--vino)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-family:var(--label);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.nav ul a:hover{color:var(--vino)}
+.nav .btn{padding:11px 18px;font-size:12px}
+/* hero */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding:120px 0 104px}
+.hero .frame{position:absolute;inset:24px;border:1px solid rgba(240,168,205,.55);pointer-events:none}
+.hero .big{position:absolute;right:-4vw;top:-8vw;font-family:var(--display);font-weight:560;font-size:min(46vw,620px);line-height:.8;color:var(--vino);user-select:none}
+.hero .wrap{position:relative}
+.hero .label{color:var(--rosa)}
+.hero h1{color:#fff;font-size:clamp(52px,9vw,124px);line-height:.92;margin:28px 0 12px}
+.hero .acc{color:var(--rosa);font-size:clamp(28px,4vw,48px)}
+.hero p.lead{max-width:560px;font-size:19px;color:#f5e8ec;margin:28px 0 40px}
+.hero .btn{background:#fff;color:var(--vino);border-color:#fff}
+.hero .btn:hover{background:var(--rosa);border-color:var(--rosa)}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.hero .btn.ghost:hover{background:#fff;color:var(--vino)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* problems */
+.split{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.list{border-top:1px solid var(--line);margin:0;padding:0;list-style:none}
+.list li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line);font-size:18px}
+.list .n{font-family:var(--display);font-weight:560;font-size:32px;color:var(--vino);line-height:1}
+/* services */
+.services{background:var(--blanco)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--vino);margin-top:56px}
+.svc{padding:32px 28px 36px 0;border-bottom:1px solid var(--line)}
+.svc:not(:nth-child(3n)){border-right:1px solid var(--line);margin-right:0}
+.svc:nth-child(3n+2),.svc:nth-child(3n){padding-left:28px}
+.svc .label{color:var(--vino)}
+.svc h3{font-size:30px;line-height:1;margin:14px 0 12px}
+.svc p{margin:0 0 12px;color:var(--ink)}
+.svc ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+.svc.note{background:var(--marfil);padding:32px 28px}
+.svc.note h3{font-family:var(--accent);font-style:italic;text-transform:none;font-weight:400;font-size:30px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.step .big{font-family:var(--display);font-weight:600;font-size:120px;line-height:.85;color:var(--vino)}
+.step h3{font-family:var(--accent);font-style:italic;text-transform:none;font-weight:400;font-size:32px;margin:18px 0 8px}
+.step p{margin:0;color:var(--ink)}
+/* idea */
+.idea{background:var(--lila);padding:112px 0}
+.idea blockquote{margin:0;border-left:3px solid var(--vino);padding-left:36px}
+.idea .q{font-family:var(--display);font-weight:560;text-transform:uppercase;color:var(--vino);font-size:clamp(40px,6.5vw,88px);line-height:.98}
+.idea .acc{display:block;font-size:clamp(28px,4vw,46px);margin-top:16px}
+/* diagnostico */
+.diag .levels{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:56px}
+.level{background:var(--blanco);border:1px solid var(--line);padding:40px}
+.level.pro{border-color:var(--vino);box-shadow:inset 0 3px 0 var(--vino)}
+.level h3{font-size:34px;line-height:1;margin:14px 0 4px}
+.level .acc{font-size:22px}
+.level ul{padding-left:18px;margin:20px 0 0}
+.level li{margin-bottom:8px}
+.level .small{font-size:14px;color:var(--muted);margin-top:20px}
+.dims{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.dims span{font-family:var(--label);font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--vino);color:var(--vino);padding:7px 12px;border-radius:2px}
+/* projects */
+.projects{background:var(--blanco)}
+.plist{margin-top:48px;border-top:1px solid var(--vino)}
+.prow{display:grid;grid-template-columns:72px 1fr 1.8fr;gap:28px;align-items:baseline;padding:32px 0;border-bottom:1px solid var(--line)}
+.prow .ph .label{display:block;margin-top:10px}
+.prow .pd p{margin:0;line-height:1.6}
+.prow .pd .res{margin-top:12px;padding-left:14px;border-left:2px solid var(--vino)}
+.prow .n{font-family:var(--display);font-weight:560;font-size:28px;color:var(--vino)}
+.prow h3{font-size:28px;line-height:1}
+.prow .label{color:var(--muted)}
+
+.pnote{font-size:14px;color:var(--muted);margin-top:20px}
+/* contact */
+.contact{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding:120px 0}
+.contact .ah{position:absolute;right:-2vw;bottom:-10vw;font-family:var(--display);font-weight:500;font-size:min(42vw,560px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(240,168,205,.5);user-select:none}
+.contact .wrap{position:relative}
+.contact .label{color:var(--rosa)}
+.contact h2{color:#fff;margin:20px 0 10px}
+.contact .acc{color:var(--rosa);font-size:clamp(26px,3.5vw,42px)}
+.contact p{max-width:560px;color:#f5e8ec;margin:24px 0 40px}
+.contact .btn{background:#fff;color:var(--vino);border-color:#fff}
+.contact .btn:hover{background:var(--rosa);border-color:var(--rosa)}
+.contact .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.contact .btn.ghost:hover{background:#fff;color:var(--vino)}
+footer{background:var(--deep);color:#d9c2c9;border-top:1px solid rgba(240,168,205,.35);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
+footer .label{color:#d9c2c9}
+@media (max-width:900px){
+  .nav ul{display:none}
+  section{padding:72px 0}
+  .split{grid-template-columns:1fr;gap:32px}
+  .grid{grid-template-columns:1fr}
+  .svc,.svc:nth-child(3n+2),.svc:nth-child(3n){padding:28px 0;border-right:0!important}
+  .svc.note{padding:28px 20px}
+  .steps{grid-template-columns:1fr 1fr;gap:40px 24px}
+  .step .big{font-size:88px}
+  .diag .levels{grid-template-columns:1fr}
+  .level{padding:28px}
+  .prow{grid-template-columns:48px 1fr;gap:6px 16px}
+  .prow .pd{grid-column:2}
+  .hero{padding:96px 0 80px}
+  .hero .frame{inset:12px}
+}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.list li{grid-template-columns:48px 1fr}}
+</style>
+<link rel="stylesheet" href="assets/chat.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="mono" href="#inicio" aria-label="Anyely Huelgos, inicio">A<span>H</span></a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como-trabajo">Cómo trabajo</a></li>
+        <li><a href="#diagnostico">Diagnóstico</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="ugc/">Tech UGC</a></li>
+      </ul>
+    </nav>
+    <button class="btn" type="button" data-abrir-chat>Escríbeme</button>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="frame"></div>
+  <div class="big" aria-hidden="true">A</div>
+  <div class="wrap">
+    <div class="label">N.º 01 · Consultora tecnológica · Web, automatización e IA</div>
+    <h1>Analizo,<br>desarrollo e<br>implemento</h1>
+    <div class="acc">soluciones para tu negocio</div>
+    <p class="lead">Soy Anyely Huelgos. Ayudo a emprendedores y empresas a convertir sus necesidades en soluciones digitales: desde entender el problema hasta construir e implementar lo que lo resuelve.</p>
+    <div class="ctas">
+      <button class="btn" type="button" data-abrir-chat>Cuéntame qué quieres resolver</button>
+      <a class="btn ghost" href="#servicios">Ver servicios</a>
+    </div>
+  </div>
+</section>
+
+<section id="problemas">
+  <div class="wrap split">
+    <div>
+      <div class="label">N.º 02 · ¿Te pasa esto?</div>
+      <h2 style="margin-top:20px">Tu negocio trabaja más <span class="acc">de la cuenta</span></h2>
+      <p style="margin-top:24px;max-width:420px">No se trata de usar tecnología por moda. Se trata de que tu negocio funcione mejor, ahorre tiempo y pueda crecer.</p>
+    </div>
+    <ol class="list">
+      <li><span class="n">01</span><span>Dependes solo de redes sociales para vender y no tienes una página propia.</span></li>
+      <li><span class="n">02</span><span>Respondes las mismas preguntas todo el día.</span></li>
+      <li><span class="n">03</span><span>Haces a mano tareas que se repiten cada semana.</span></li>
+      <li><span class="n">04</span><span>Gestionas reservas, pedidos o clientes en mensajes y hojas sueltas.</span></li>
+      <li><span class="n">05</span><span>Tus herramientas no se conectan entre sí.</span></li>
+      <li><span class="n">06</span><span>Quieres usar inteligencia artificial, pero no sabes por dónde empezar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="label">N.º 03 · Servicios</div>
+    <h2 style="margin-top:20px">Soluciones <span class="acc">a tu medida</span></h2>
+    <div class="grid">
+      <div class="svc">
+        <div class="label">01 · Presencia digital</div>
+        <h3>Páginas web y tiendas</h3>
+        <p>Páginas que explican lo que haces y tiendas en Shopify que venden por ti.</p>
+        <ul><li>Landing pages</li><li>Sitios corporativos</li><li>Tiendas en Shopify</li><li>Mejoras y optimización</li></ul>
+      </div>
+      <div class="svc">
+        <div class="label">02 · Procesos</div>
+        <h3>Automatización</h3>
+        <p>Procesos que funcionan solos, sin copiar y pegar ni depender de la memoria.</p>
+        <ul><li>Flujos de trabajo</li><li>Captación y gestión de clientes potenciales</li><li>Conexión entre plataformas</li></ul>
+      </div>
+      <div class="svc">
+        <div class="label">03 · Inteligencia artificial</div>
+        <h3>IA aplicada</h3>
+        <p>Asistentes y agentes que atienden, organizan y responden con la información de tu negocio.</p>
+        <ul><li>Asistentes para atención</li><li>Agentes de IA</li><li>Bases de conocimiento</li></ul>
+      </div>
+      <div class="svc">
+        <div class="label">04 · Desarrollo</div>
+        <h3>Software a medida</h3>
+        <p>Herramientas internas cuando lo que existe no se adapta a cómo trabajas.</p>
+        <ul><li>Sistemas de reservas</li><li>Paneles administrativos</li><li>Integraciones</li></ul>
+      </div>
+      <div class="svc">
+        <div class="label">05 · Visibilidad</div>
+        <h3>SEO y GEO</h3>
+        <p>Que te encuentren en Google y en las respuestas de las herramientas de IA.</p>
+        <ul><li>Diagnóstico inicial</li><li>SEO en la página y local</li><li>Contenido estructurado</li></ul>
+      </div>
+      <div class="svc note">
+        <div class="label">¿No sabes cuál necesitas?</div>
+        <h3>Para eso es la primera conversación.</h3>
+        <p>A veces la respuesta es un sistema a medida, a veces una automatización sencilla y a veces no hace falta desarrollar nada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-trabajo">
+  <div class="wrap">
+    <div class="label">N.º 04 · Cómo trabajo</div>
+    <h2 style="margin-top:20px">Del problema <span class="acc">a la solución</span></h2>
+    <div class="steps">
+      <div class="step"><div class="big">01</div><h3>Entiendo</h3><p>Cómo funciona tu negocio hoy, qué te quita tiempo o ventas y qué quieres conseguir.</p></div>
+      <div class="step"><div class="big">02</div><h3>Propongo</h3><p>La solución más simple que lo resuelva, con alcance, tiempos e inversión claros desde el inicio.</p></div>
+      <div class="step"><div class="big">03</div><h3>Construyo</h3><p>Te muestro el diseño antes de programar y avanzamos por etapas que puedes revisar.</p></div>
+      <div class="step"><div class="big">04</div><h3>Acompaño</h3><p>Después de la entrega: ajustes, soporte y mejoras cuando las necesites.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="idea">
+  <div class="wrap">
+    <blockquote>
+      <div class="q">No se trata de usar tecnología por moda.</div>
+      <span class="acc">Se trata de que tu negocio funcione mejor.</span>
+    </blockquote>
+  </div>
+</section>
+
+<section class="diag" id="diagnostico">
+  <div class="wrap">
+    <div class="label">N.º 05 · Diagnóstico Tecnológico Empresarial</div>
+    <h2 style="margin-top:20px">Antes de invertir, <span class="acc">un buen diagnóstico</span></h2>
+    <p style="max-width:640px;margin-top:24px">Muchas veces el problema no es la herramienta, sino saber dónde aplicarla. El diagnóstico te dice qué conviene hacer, en qué orden y cuánto podría costar.</p>
+    <div class="levels">
+      <div class="level">
+        <div class="label">Paso 1</div>
+        <h3>Conversación inicial</h3>
+        <div class="acc">sin costo</div>
+        <ul>
+          <li>Conozco tu negocio y lo que quieres resolver.</li>
+          <li>Vemos si hay una oportunidad clara de trabajo.</li>
+          <li>Te digo el siguiente paso más conveniente.</li>
+        </ul>
+        <p class="small">Una videollamada de 20 a 30 minutos.</p>
+      </div>
+      <div class="level pro">
+        <div class="label">Paso 2</div>
+        <h3>Diagnóstico profesional</h3>
+        <div class="acc">cuando el caso lo necesita</div>
+        <ul>
+          <li>Reviso tus procesos, herramientas y presencia digital.</li>
+          <li>Identifico problemas y oportunidades, y los priorizo.</li>
+          <li>Recibes un informe con recomendaciones, complejidad e inversión estimada.</li>
+          <li>Te presento los resultados en una sesión.</li>
+        </ul>
+        <p class="small">Entre 5 y 10 días hábiles después de recibir la información. Inversión según el alcance.</p>
+      </div>
+    </div>
+    <div class="dims" aria-label="Qué se analiza">
+      <span>Presencia digital</span><span>Procesos</span><span>Herramientas e integraciones</span><span>Oportunidades de IA</span><span>Sistemas a medida</span><span>SEO y GEO</span>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="proyectos">
+  <div class="wrap">
+    <div class="label">N.º 06 · Proyectos</div>
+    <h2 style="margin-top:20px">Algunos proyectos <span class="acc">en los que he trabajado</span></h2>
+    <div class="plist">
+      <div class="prow"><span class="n">01</span><div class="ph"><h3>Planecitos</h3><span class="label">Producto digital propio · Suscripción</span></div><div class="pd"><p>Plataforma de actividades para niños de 2 a 5 años, con cerca de 200 actividades, 50 cuentos y 50 imprimibles. La diseñé y desarrollé completa: página de ventas con planes mensual y anual, cobro de la suscripción a través de Hotmart y base de datos en Supabase.</p><p class="res">Cuando alguien compra, su acceso se habilita al instante con el mismo correo de la compra, y una automatización de correo lo acompaña desde el primer día. Incluye un plan gratuito para conocer la plataforma.</p></div></div>
+      <div class="prow"><span class="n">02</span><div class="ph"><h3>La Kumbre del Huila</h3><span class="label">Turismo · Plataforma de reservas</span></div><div class="pd"><p>Las reservas llegaban por WhatsApp y algunos clientes se perdían esperando respuesta. Desarrollé una plataforma de reservas a medida en Python (Django), con pagos y panel de administración, y una automatización que confirma cada reserva al cliente y al hotel, bloquea la cabaña en el calendario y envía recordatorios a ambos días antes.</p><p class="res"><b>Resultado:</b> Los clientes dejaron de escribir por WhatsApp y empezaron a reservar directamente en la web, sin esperar respuesta.</p></div></div>
+      <div class="prow"><span class="n">03</span><div class="ph"><h3>Pequeños Sueños</h3><span class="label">Comercio electrónico · Demostrativo</span></div><div class="pd"><p>Tienda en Shopify para una marca de productos para bebés y niños. Diseño y configuración completa: tema personalizado, secciones a medida, catálogo con filtros, pagos y envíos.</p></div></div>
+      <div class="prow"><span class="n">04</span><div class="ph"><h3>Aurora Manrique</h3><span class="label">Consultoría de marketing · Captación de leads</span></div><div class="pd"><p>Sitio web para una consultora de marketing, con formulario conectado a una base de datos (Supabase) y un panel administrativo donde se ven todos los leads que llegan y su información, organizados en un solo lugar.</p></div></div>
+      <div class="prow"><span class="n">05</span><div class="ph"><h3>Bertolli Pro 900</h3><span class="label">Landing de producto · Demostrativo</span></div><div class="pd"><p>Landing para una cocina a gas de marca ficticia, desarrollada en HTML, CSS y JavaScript. Incluye un asistente con IA que responde todas las preguntas sobre el producto y un cotizador que calcula las opciones de financiación en el momento.</p></div></div>
+    </div>
+    <p class="pnote">¿Quieres ver alguno en detalle? Escríbeme y te lo muestro en una reunión.</p>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="ah" aria-hidden="true">AH</div>
+  <div class="wrap">
+    <div class="label">N.º 07 · ¿Hablamos?</div>
+    <h2>Cuéntame qué<br>quieres resolver</h2>
+    <div class="acc">y lo revisamos juntos</div>
+    <p>Escríbeme por el chat con un poco de contexto: qué hace tu negocio, qué te gustaría mejorar y cómo lo manejas hoy. Te respondo personalmente y la primera conversación no tiene costo.</p>
+    <div class="ctas">
+      <button class="btn" type="button" data-abrir-chat>Escríbeme por el chat</button>
+      <a class="btn ghost" href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="label">Anyely Huelgos · Consultora tecnológica</span>
+    <span>Neiva, Colombia · Trabajo remoto con clientes hispanohablantes</span>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="assets/chat.js" defer></script>
+</body>
+</html>
