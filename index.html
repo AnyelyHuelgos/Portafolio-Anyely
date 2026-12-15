@@ -3,224 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tech UGC · Anyely Huelgos</title>
-<meta name="description" content="Videos UGC en español para software, apps y herramientas de IA. Demostraciones en pantalla, tutoriales y problema y solución, explicados con criterio técnico.">
-<meta property="og:title" content="Tech UGC · Anyely Huelgos">
+<title>Anyely Huelgos · Creadora de contenido tech</title>
+<meta name="description" content="Videos UGC en español para software, apps, tiendas online y herramientas de IA. Demostraciones reales, explicadas por una desarrolladora.">
+<meta property="og:title" content="Anyely Huelgos · Creadora de contenido tech">
 <meta property="og:description" content="Videos UGC en español para marcas de tecnología, hechos por una desarrolladora.">
+<meta property="og:image" content="/media/anyely-hero.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<style>
-@font-face{font-family:Imbue;src:url(assets/fonts/Imbue.ttf) format("truetype");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(assets/fonts/InstrumentSerif-Italic.ttf) format("truetype");font-style:italic;font-display:swap}
-@font-face{font-family:"Cal Sans";src:url(assets/fonts/CalSans-Regular.ttf) format("truetype");font-display:swap}
-@font-face{font-family:"DM Sans";src:url(assets/fonts/DMSans.ttf) format("truetype");font-weight:100 1000;font-display:swap}
-:root{--marfil:#f8f2e8;--blanco:#fff;--lila:#ece1f7;--line:#e3d6cf;--ink:#2a0a12;--muted:#6b5459;--vino:#5a1022;--deep:#3d0a17;--rosa:#f0a8cd;
---display:Imbue,"Bodoni Moda",Didot,Georgia,serif;--accent:"Instrument Serif","Times New Roman",Georgia,serif;--label:"Cal Sans","DM Sans",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--marfil);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.label{font-family:var(--label);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-h1,h2,h3{font-family:var(--display);font-weight:560;text-transform:uppercase;letter-spacing:-.005em;margin:0;color:var(--vino)}
-h2{font-size:clamp(40px,6vw,72px);line-height:.98}
-.acc{font-family:var(--accent);font-style:italic;font-weight:400;text-transform:none;color:var(--vino)}
-section{padding:96px 0}
-.btn{cursor:pointer;display:inline-flex;align-items:center;gap:10px;background:var(--vino);color:#fff;text-decoration:none;font-family:var(--label);letter-spacing:.12em;text-transform:uppercase;font-size:14px;padding:16px 24px;border-radius:2px;border:1px solid var(--vino);transition:background .2s}
-.btn:hover{background:var(--deep)}
-.btn.ghost{background:transparent;color:var(--vino)}
-.btn.ghost:hover{background:var(--vino);color:#fff}
-.btn:focus-visible,a:focus-visible{outline:2px solid var(--vino);outline-offset:3px}
-header{position:sticky;top:0;z-index:10;background:rgba(248,242,232,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.mono{font-family:var(--display);font-weight:560;font-size:30px;color:var(--vino);text-decoration:none;line-height:1;letter-spacing:-.04em}
-.mono span{color:transparent;-webkit-text-stroke:1px var(--vino)}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-family:var(--label);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
-.nav ul a:hover{color:var(--vino)}
-.nav .btn{padding:11px 18px;font-size:12px}
-/* hero */
-.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden;padding:112px 0 96px}
-.hero .frame{position:absolute;inset:20px;border:1px solid rgba(240,168,205,.35);pointer-events:none}
-.hero .label{color:var(--rosa)}
-.hero h1{color:#fff;font-size:clamp(52px,9vw,124px);line-height:.92;margin:18px 0 0;max-width:11ch}
-.hero h1 .acc{color:var(--rosa)}
-.hero p{max-width:560px;color:#ecd9de;font-size:19px;margin:28px 0 0}
-.hero .en{font-size:15px;color:#c9aab3;margin-top:10px}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
-.hero .btn{background:#fff;color:var(--vino);border-color:#fff}
-.hero .btn:hover{background:var(--rosa);border-color:var(--rosa)}
-.hero .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-.hero .btn.ghost:hover{background:#fff;color:var(--vino)}
-/* por qué */
-.why{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--vino);margin-top:56px}
-.why div{padding:32px 28px 8px 0}
-.why div+div{padding-left:28px;border-left:1px solid var(--line)}
-.why .n{font-family:var(--display);font-weight:560;font-size:56px;color:var(--vino);line-height:1}
-.why h3{font-size:22px;margin:14px 0 8px}
-.why p{margin:0;color:var(--muted)}
-/* formatos */
-.fmt{background:var(--blanco)}
-.flist{margin-top:48px;border-top:1px solid var(--vino)}
-.frow{display:grid;grid-template-columns:72px 1fr 1.6fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
-.frow .n{font-family:var(--display);font-weight:560;font-size:28px;color:var(--vino)}
-.frow h3{font-size:24px}
-.frow p{margin:0}
-/* muestras */
-.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:48px}
-.sample{background:var(--blanco);border:1px solid var(--line);padding:14px}
-.sample video,.sample .ph{display:block;width:100%;aspect-ratio:9/16;background:var(--lila);object-fit:cover}
-.sample .ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;color:var(--vino);font-family:var(--label);font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line)}
-.sample .meta{padding:16px 4px 4px}
-.sample h3{font-size:20px;margin:6px 0 4px}
-.sample p{margin:0;font-size:15px;color:var(--muted)}
-.disclaimer{margin-top:28px;font-size:14px;color:var(--muted);max-width:720px}
-/* tarifas */
-.rates{margin-top:48px;border-top:1px solid var(--vino)}
-.rate{display:grid;grid-template-columns:1fr auto;gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.rate h3{font-size:22px}
-.rate p{margin:4px 0 0;color:var(--muted);font-size:15px}
-.rate .price{font-family:var(--display);font-weight:560;font-size:30px;color:var(--vino);white-space:nowrap;text-align:right}
-.rate .price small{display:block;font-family:var(--label);font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:400}
-.terms{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:12px 40px;font-size:15px}
-.terms div{padding-left:14px;border-left:2px solid var(--vino)}
-/* proceso */
-.proc{background:var(--lila)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
-.step .big{font-family:var(--display);font-weight:600;font-size:110px;line-height:.85;color:var(--vino)}
-.step h3{font-size:20px;margin:14px 0 6px}
-.step p{margin:0;font-size:15px}
-/* contacto */
-.contact{background:var(--deep);color:#fff;text-align:center}
-.contact h2{color:#fff}
-.contact h2 .acc{color:var(--rosa)}
-.contact p{color:#ecd9de;max-width:560px;margin:20px auto 0}
-.contact .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
-.contact .btn{background:#fff;color:var(--vino);border-color:#fff}
-.contact .btn:hover{background:var(--rosa);border-color:var(--rosa)}
-.contact .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
-.contact .btn.ghost:hover{background:#fff;color:var(--vino)}
-footer{background:var(--deep);color:#d9c2c9;border-top:1px solid rgba(240,168,205,.35);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px}
-footer .label{color:#d9c2c9}
-@media (max-width:900px){
-  .nav ul{display:none}
-  section{padding:72px 0}
-  .why{grid-template-columns:1fr}
-  .why div,.why div+div{padding:28px 0;border-left:0;border-bottom:1px solid var(--line)}
-  .frow{grid-template-columns:48px 1fr;gap:6px 16px}
-  .frow p{grid-column:2}
-  .samples{grid-template-columns:1fr 1fr}
-  .terms{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr;gap:40px 24px}
-  .step .big{font-size:84px}
-  .hero .frame{inset:12px}
-}
-@media (max-width:520px){.samples{grid-template-columns:1fr}.rate{grid-template-columns:1fr}.rate .price{text-align:left}}
-</style>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
     <a class="mono" href="#" aria-label="Anyely Huelgos, inicio">A<span>H</span></a>
-    <nav aria-label="Tech UGC">
+    <nav aria-label="Secciones">
       <ul>
-        <li><a href="#formatos">Formatos</a></li>
-        <li><a href="#muestras">Muestras</a></li>
-        <li><a href="#tarifas">Tarifas</a></li>
-        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#trabajos">Trabajos</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
       </ul>
     </nav>
-    <a class="btn" href="https://ig.me/m/anyelyhuelgos.dev" target="_blank" rel="noopener">Escríbeme</a>
+    <a class="btn" href="#contacto">Trabajemos</a>
   </div>
 </header>
 
 <main>
+<!-- 1. PORTADA -->
 <section class="hero">
   <div class="frame" aria-hidden="true"></div>
-  <div class="wrap">
-    <span class="label">N.º 01 · Tech UGC en español</span>
-    <h1>Tu producto, <span class="acc">explicado</span> por quien lo entiende</h1>
-    <p>Hago videos UGC para software, apps y herramientas de IA. Soy desarrolladora, así que pruebo el producto de verdad y lo muestro en pantalla con un lenguaje que tu cliente entiende.</p>
-    <p class="en">Spanish-language UGC for SaaS, apps and AI tools, made by a developer. Colombia · LATAM.</p>
-    <div class="ctas">
-      <a class="btn" href="#muestras">Ver muestras</a>
-      <a class="btn ghost" href="#tarifas">Tarifas</a>
+  <div class="wrap grid">
+    <div>
+      <span class="label">N.º 01 · Portafolio UGC</span>
+      <h1>Anyely Huelgos</h1>
+      <div class="role">Creadora de contenido tech · Desarrolladora web</div>
+      <p class="phrase">Hago que tu producto se entienda en 30 segundos, porque primero lo uso de verdad.</p>
+      <div class="ctas">
+        <a class="btn" href="#trabajos">Ver trabajos</a>
+        <a class="btn ghost" href="#contacto">Trabajemos juntos</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="/media/anyely-hero.jpg" alt="Anyely Huelgos" width="800" height="1000">
+      <span class="tag">Colombia · En español</span>
     </div>
   </div>
 </section>
 
-<section>
+<!-- 2. SOBRE MÍ -->
+<section class="about" id="sobre-mi">
+  <div class="wrap grid">
+    <div class="photo"><img src="/media/anyely-about.jpg" alt="Anyely Huelgos" width="800" height="1000" loading="lazy"></div>
+    <div>
+      <span class="label">Sobre mí</span>
+      <h2>Desarrolladora que <span class="acc">explica</span> tecnología</h2>
+      <p>Soy Anyely, desarrolladora web y consultora tecnológica en Colombia. Construyo tiendas en Shopify, páginas web, automatizaciones y asistentes con IA para negocios.</p>
+      <p>Esa experiencia es mi diferencia como creadora: no leo un guion sobre tu producto, lo pruebo, entiendo cómo funciona y lo muestro en pantalla como se lo explicaría a un cliente. Así tu audiencia entiende rápido qué hace y por qué le sirve.</p>
+      <div class="chips"><span>Software y SaaS</span><span>Apps</span><span>Herramientas de IA</span><span>Ecommerce</span><span>Diseño</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. TRABAJOS -->
+<section class="work" id="trabajos">
+  <div class="wrap">
+    <span class="label">Trabajos</span>
+    <h2>Así <span class="acc">se ve</span></h2>
+    <div class="works">
+      <article class="piece">
+        <div class="phone"><video src="/media/video-shopify.mp4" poster="/media/video-shopify.jpg" controls playsinline preload="none" aria-label="Video: Shopify"></video></div>
+        <div class="meta"><span class="label">N.º 01 · Demo · cámara y pantalla</span><h3>Shopify</h3><p>Lo que puedes cambiar tú misma en tu tienda: fotos, precios, productos, diseño, pedidos e inventario.</p></div>
+      </article>
+      <article class="piece">
+        <div class="phone"><video src="/media/video-chatbot.mp4" poster="/media/video-chatbot.jpg" controls playsinline preload="none" aria-label="Video: Chatbot en una landing"></video></div>
+        <div class="meta"><span class="label">N.º 02 · Demo · asistente con IA</span><h3>Chatbot en una landing</h3><p>Un asistente que responde preguntas del producto y guía la cotización sin depender de WhatsApp.</p></div>
+      </article>
+      <article class="piece">
+        <div class="phone"><video src="/media/reel-checkout.mp4" poster="/media/reel-checkout.jpg" controls playsinline preload="none" aria-label="Video: Checkout"></video></div>
+        <div class="meta"><span class="label">N.º 03 · Educativo · ecommerce</span><h3>Checkout</h3><p>Por qué se abandonan los carritos antes de pagar y qué revisar en el último paso de la compra.</p></div>
+      </article>
+      <article class="piece">
+        <div class="phone"><video src="/media/reel-whatsapp.mp4" poster="/media/reel-whatsapp.jpg" controls playsinline preload="none" aria-label="Video: WhatsApp"></video></div>
+        <div class="meta"><span class="label">N.º 04 · Educativo · automatización</span><h3>WhatsApp</h3><p>La diferencia entre programar mensajes y automatizar la atención, con los costos explicados.</p></div>
+      </article>
+      <article class="piece">
+        <div class="phone"><video src="/media/reel-ia.mp4" poster="/media/reel-ia.jpg" controls playsinline preload="none" aria-label="Video: La IA no falla"></video></div>
+        <div class="meta"><span class="label">N.º 05 · Opinión · inteligencia artificial</span><h3>La IA no falla</h3><p>Por qué el reto no es la herramienta: primero el proceso, después la tecnología.</p></div>
+      </article>
+      <article class="piece">
+        <div class="phone"><video src="/media/reel-diseno.mp4" poster="/media/reel-diseno.jpg" controls playsinline preload="none" aria-label="Video: Diseño antes de programar"></video></div>
+        <div class="meta"><span class="label">N.º 06 · Educativo · desarrollo web</span><h3>Diseño antes de programar</h3><p>Cómo aprobar el diseño de una página antes de programarla para que no haya sorpresas.</p></div>
+      </article>
+    </div>
+    <p class="disclaimer">Las muestras son contenido propio, creado para mis cuentas y este portafolio. No son campañas pagadas por las marcas que aparecen en ellas.</p>
+  </div>
+</section>
+
+<!-- 4. SERVICIOS -->
+<section id="servicios">
+  <div class="wrap">
+    <span class="label">Servicios</span>
+    <h2>Lo que <span class="acc">hago</span></h2>
+    <div class="flist">
+      <div class="frow"><span class="n">01</span><h3>Demo de producto</h3><p>Grabación de pantalla con mi voz o a cámara: qué hace la herramienta y cómo se usa, en 30 a 60 segundos.</p></div>
+      <div class="frow"><span class="n">02</span><h3>Problema y solución</h3><p>Empieza con una situación real del negocio y termina con tu producto resolviéndola. Ideal para anuncios.</p></div>
+      <div class="frow"><span class="n">03</span><h3>Tutorial y onboarding</h3><p>Videos paso a paso para que los nuevos usuarios activen tu herramienta sin escribirle a soporte.</p></div>
+      <div class="frow"><span class="n">04</span><h3>Cuenta desde cero <span class="new">Nuevo</span></h3><p>Creo y publico contenido todos los días en una cuenta nueva de tu marca en TikTok o Instagram, para que crezca con videos hechos para ese canal.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. POR QUÉ CONMIGO -->
+<section style="background:var(--blanco)">
   <div class="wrap">
     <span class="label">Por qué conmigo</span>
     <h2>Menos guion leído, más <span class="acc">producto real</span></h2>
     <div class="why">
-      <div><div class="n">01</div><h3>Criterio técnico</h3><p>Desarrollo páginas web, automatizaciones e IA. Entiendo cómo funciona tu herramienta y la explico sin errores.</p></div>
-      <div><div class="n">02</div><h3>Demostración en pantalla</h3><p>Grabo el uso real del producto: el paso a paso, el resultado y el momento en que se entiende el valor.</p></div>
-      <div><div class="n">03</div><h3>Español neutro y cercano</h3><p>Contenido pensado para emprendedores y pymes hispanohablantes, con subtítulos y edición vertical lista para pauta.</p></div>
+      <div><div class="n">01</div><h3>Criterio técnico</h3><p>Trabajo con tecnología todos los días. Entiendo tu producto y lo explico sin errores.</p></div>
+      <div><div class="n">02</div><h3>Demostración real</h3><p>Muestro el uso del producto en pantalla: el paso a paso, el resultado y el momento en que se entiende el valor.</p></div>
+      <div><div class="n">03</div><h3>Español cercano</h3><p>Contenido para emprendedores y pymes hispanohablantes, con subtítulos y edición vertical lista para publicar o pautar.</p></div>
     </div>
   </div>
 </section>
 
-<section class="fmt" id="formatos">
-  <div class="wrap">
-    <span class="label">Formatos</span>
-    <h2>Lo que <span class="acc">grabo</span></h2>
-    <div class="flist">
-      <div class="frow"><span class="n">01</span><h3>Demo de producto</h3><p>Grabación de pantalla con mi voz o a cámara: qué hace la herramienta y cómo se usa, en 30 a 60 segundos.</p></div>
-      <div class="frow"><span class="n">02</span><h3>Problema y solución</h3><p>Empieza con una situación real del negocio y termina con tu producto resolviéndola. El formato que mejor funciona en anuncios.</p></div>
-      <div class="frow"><span class="n">03</span><h3>Tutorial y onboarding</h3><p>Videos paso a paso para que los nuevos usuarios activen la herramienta sin escribirle a soporte.</p></div>
-      <div class="frow"><span class="n">04</span><h3>Talking head o faceless</h3><p>A cámara para generar confianza, o solo pantalla y voz en off cuando el protagonista es el producto.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="muestras">
-  <div class="wrap">
-    <span class="label">Muestras</span>
-    <h2>Así <span class="acc">se ve</span></h2>
-    <div class="samples">
-      <article class="sample">
-        <video src="media/muestra-demo.mp4" poster="media/muestra-demo.jpg" controls playsinline preload="none"></video>
-        <div class="meta"><span class="label">Demo · pantalla y cámara</span><h3>Ver el diseño antes de la página</h3><p>Muestra de contenido propio.</p></div>
-      </article>
-      <article class="sample">
-        <!-- MUESTRA 2: cambia el href por el enlace de tu reel, o reemplaza este <a> por un <video> como el de arriba -->
-        <a class="ph" href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Ver mi Instagram<br>@anyelyhuelgos.dev</a>
-        <div class="meta"><span class="label">Problema y solución</span><h3>Próxima muestra</h3><p>Muestra de contenido propio.</p></div>
-      </article>
-      <article class="sample">
-        <!-- MUESTRA 3: cambia el href por el enlace de tu TikTok o reel -->
-        <a class="ph" href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">Ver mi TikTok<br>@anyely.ugc</a>
-        <div class="meta"><span class="label">Tutorial · faceless</span><h3>Próxima muestra</h3><p>Muestra de contenido propio.</p></div>
-      </article>
-    </div>
-    <p class="disclaimer">Las muestras son contenido orgánico de mis propias cuentas, no campañas pagadas por las marcas que aparecen en ellas.</p>
-  </div>
-</section>
-
-<section class="fmt" id="tarifas">
-  <div class="wrap">
-    <span class="label">Tarifas de referencia</span>
-    <h2>Precios <span class="acc">claros</span></h2>
-    <div class="rates">
-      <div class="rate"><div><h3>1 video UGC</h3><p>15 a 30 segundos, vertical, con subtítulos y una ronda de ajustes.</p></div><div class="price">$250.000 COP<small>Aprox. USD 65</small></div></div>
-      <div class="rate"><div><h3>Demo o tutorial en pantalla</h3><p>30 a 60 segundos, grabando el uso real de tu producto.</p></div><div class="price">$380.000 COP<small>Aprox. USD 95</small></div></div>
-      <div class="rate"><div><h3>Paquete de 3 videos</h3><p>Tres piezas con ángulos distintos para probar en pauta.</p></div><div class="price">$650.000 COP<small>Aprox. USD 165</small></div></div>
-      <div class="rate"><div><h3>Ganchos alternativos</h3><p>Nuevas versiones de los primeros 3 segundos del mismo video.</p></div><div class="price">$50.000 COP<small>Por cada gancho</small></div></div>
-    </div>
-    <div class="terms">
-      <div>Derechos para usar el video en anuncios: +40% por cada 30 días.</div>
-      <div>Entrega en 5 a 7 días hábiles después de recibir el producto o el acceso.</div>
-      <div>Publicación en mis cuentas y exclusividad se cotizan aparte.</div>
-      <div>Pago: 50% para empezar y 50% contra entrega.</div>
-    </div>
-  </div>
-</section>
-
-<section class="proc">
+<!-- 6. CÓMO TRABAJAMOS -->
+<section class="proc" id="como-trabajamos">
   <div class="wrap">
     <span class="label">Cómo trabajamos</span>
     <h2>Cuatro <span class="acc">pasos</span></h2>
@@ -233,25 +142,52 @@ footer .label{color:#d9c2c9}
   </div>
 </section>
 
+<!-- 7. CONTACTO -->
 <section class="contact" id="contacto">
-  <div class="wrap">
-    <h2>¿Hacemos el <span class="acc">primer video</span>?</h2>
-    <p>Cuéntame qué producto quieres mostrar y te respondo con una propuesta. Escríbeme por mensaje directo en Instagram o TikTok.</p>
-    <div class="ctas">
-      <a class="btn" href="https://ig.me/m/anyelyhuelgos.dev" target="_blank" rel="noopener">Escríbeme</a>
-      <a class="btn ghost" href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a>
-      <a class="btn ghost" href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a>
+  <div class="wrap grid">
+    <div class="intro">
+      <div class="photo cphoto"><img src="/media/anyely-contacto.jpg" alt="Anyely Huelgos" width="800" height="1000" loading="lazy"></div>
+      <span class="label" style="color:var(--rosa)">Trabajemos juntos</span>
+      <h2>¿Hacemos el <span class="acc">primer video</span>?</h2>
+      <p>Déjame tus datos y lo que quieres mostrar. Te escribo con una propuesta y mis tarifas.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a>
+      </div>
     </div>
+    <form name="contacto-ugc" method="POST" action="/gracias/" data-netlify="true" netlify-honeypot="sitio-web">
+      <input type="hidden" name="form-name" value="contacto-ugc">
+      <p class="hidden"><label>No llenar: <input name="sitio-web"></label></p>
+      <div class="row">
+        <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required></div>
+        <div><label for="marca">Marca o empresa</label><input id="marca" name="marca" autocomplete="organization" required></div>
+      </div>
+      <div class="row">
+        <div><label for="correo">Correo</label><input id="correo" name="correo" type="email" autocomplete="email" required></div>
+        <div><label for="whatsapp">WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="interes">¿Qué te interesa?</label>
+      <select id="interes" name="interes" required>
+        <option value="">Elige una opción</option>
+        <option>Un video UGC</option>
+        <option>Paquete de varios videos</option>
+        <option>Cuenta desde cero</option>
+        <option>Todavía no sé, quiero asesoría</option>
+      </select>
+      <label for="mensaje">Cuéntame del producto</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Qué es, a quién le vendes y qué quieres lograr con el video"></textarea>
+      <label class="check"><input type="checkbox" name="autorizo-datos" value="si" required> Autorizo que Anyely Huelgos use estos datos solo para contactarme sobre esta solicitud.</label>
+      <button class="btn" type="submit">Enviar</button>
+    </form>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <span class="label">Anyely Huelgos · Tech UGC</span>
-    <span>Neiva, Colombia · <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a></span>
+    <span>Anyely Huelgos · Creadora de contenido tech</span>
+    <span>Colombia · <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a></span>
   </div>
 </footer>
-
 </body>
 </html>
