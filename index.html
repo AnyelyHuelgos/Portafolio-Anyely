@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anyely Huelgos · Creadora de contenido tech</title>
-<meta name="description" content="Videos UGC en español para software, apps, tiendas online y herramientas de IA. Demostraciones reales, explicadas por una desarrolladora.">
+<title data-en="Anyely Huelgos · Tech content creator">Anyely Huelgos · Creadora de contenido tech</title>
+<meta name="description" content="Videos UGC en español e inglés para software, apps, tiendas online y herramientas de IA. Demostraciones reales, explicadas por una desarrolladora.">
 <meta property="og:title" content="Anyely Huelgos · Creadora de contenido tech">
-<meta property="og:description" content="Videos UGC en español para marcas de tecnología, hechos por una desarrolladora.">
+<meta property="og:description" content="Videos UGC en español e inglés para marcas de tecnología, hechos por una desarrolladora.">
 <meta property="og:image" content="/media/anyely-hero.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
+<meta property="og:locale:alternate" content="en_US">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -17,16 +18,22 @@
 
 <header>
   <div class="wrap nav">
-    <a class="mono" href="#" aria-label="Anyely Huelgos, inicio">A<span>H</span></a>
+    <a class="mono" href="#" aria-label="Anyely Huelgos">A<span>H</span></a>
     <nav aria-label="Secciones">
       <ul>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#trabajos">Trabajos</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="#sobre-mi" data-en="About me">Sobre mí</a></li>
+        <li><a href="#trabajos" data-en="Work">Trabajos</a></li>
+        <li><a href="#servicios" data-en="Services">Servicios</a></li>
+        <li><a href="#como-trabajamos" data-en="How we work">Cómo trabajamos</a></li>
       </ul>
     </nav>
-    <a class="btn" href="#contacto">Trabajemos</a>
+    <div class="nav-end">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn" href="#contacto" data-en="Let’s work">Trabajemos</a>
+    </div>
   </div>
 </header>
 
@@ -36,120 +43,134 @@
   <div class="frame" aria-hidden="true"></div>
   <div class="wrap grid">
     <div>
-      <span class="label">N.º 01 · Portafolio UGC</span>
+      <span class="label" data-en="N.º 01 · UGC Portfolio">N.º 01 · Portafolio UGC</span>
       <h1>Anyely Huelgos</h1>
-      <div class="role">Creadora de contenido tech · Desarrolladora web</div>
-      <p class="phrase">Hago que tu producto se entienda en 30 segundos, porque primero lo uso de verdad.</p>
+      <div class="role" data-en="Tech content creator · Web developer">Creadora de contenido tech · Desarrolladora web</div>
+      <p class="phrase" data-en="I make your product easy to understand in 30 seconds, because I use it first.">Hago que tu producto se entienda en 30 segundos, porque primero lo uso de verdad.</p>
       <div class="ctas">
-        <a class="btn" href="#trabajos">Ver trabajos</a>
-        <a class="btn ghost" href="#contacto">Trabajemos juntos</a>
+        <a class="btn" href="#trabajos" data-en="See my work">Ver trabajos</a>
+        <a class="btn ghost" href="#contacto" data-en="Let’s work together">Trabajemos juntos</a>
       </div>
     </div>
     <div class="photo">
       <img src="/media/anyely-hero.jpg" alt="Anyely Huelgos" width="800" height="1000">
-      <span class="tag">Colombia · En español</span>
+      <span class="tag" data-en="Colombia · Spanish and English">Colombia · Español e inglés</span>
     </div>
   </div>
 </section>
 
-<!-- 2. SOBRE MÍ -->
+<!-- 2. VIDEO DE PRESENTACIÓN
+     Para activarlo: sube media/presentacion.mp4 y borra la palabra hidden de la línea de abajo. -->
+<section class="intro-video" id="presentacion" hidden>
+  <div class="wrap grid">
+    <div class="phone"><video src="/media/presentacion.mp4" poster="/media/presentacion.jpg" controls playsinline preload="none" aria-label="Video: Anyely Huelgos"></video></div>
+    <div>
+      <span class="label" data-en="Hi">Hola</span>
+      <h2 data-en='Meet me <span class="acc">in 25 seconds</span>'>Conóceme <span class="acc">en 25 segundos</span></h2>
+      <p data-en="Who I am, how I work and what kind of videos I make for tech brands.">Quién soy, cómo trabajo y qué tipo de videos hago para marcas de tecnología.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SOBRE MÍ -->
 <section class="about" id="sobre-mi">
   <div class="wrap grid">
     <div class="photo"><img src="/media/anyely-about.jpg" alt="Anyely Huelgos" width="800" height="1000" loading="lazy"></div>
     <div>
-      <span class="label">Sobre mí</span>
-      <h2>Desarrolladora que <span class="acc">explica</span> tecnología</h2>
-      <p>Soy Anyely, desarrolladora web y consultora tecnológica en Colombia. Construyo tiendas en Shopify, páginas web, automatizaciones y asistentes con IA para negocios.</p>
-      <p>Esa experiencia es mi diferencia como creadora: no leo un guion sobre tu producto, lo pruebo, entiendo cómo funciona y lo muestro en pantalla como se lo explicaría a un cliente. Así tu audiencia entiende rápido qué hace y por qué le sirve.</p>
-      <div class="chips"><span>Software y SaaS</span><span>Apps</span><span>Herramientas de IA</span><span>Ecommerce</span><span>Diseño</span></div>
+      <span class="label" data-en="About me">Sobre mí</span>
+      <h2 data-en='A developer who <span class="acc">explains</span> tech'>Desarrolladora que <span class="acc">explica</span> tecnología</h2>
+      <p data-en="I’m Anyely, a web developer and tech consultant based in Colombia. I build Shopify stores, websites, automations and AI assistants for businesses.">Soy Anyely, desarrolladora web y consultora tecnológica en Colombia. Construyo tiendas en Shopify, páginas web, automatizaciones y asistentes con IA para negocios.</p>
+      <p data-en="That experience is what sets me apart as a creator: I don’t just read a script about your product. I use it, understand how it works and show it on screen the way I’d explain it to a client. Your audience quickly gets what it does and why it matters to them.">Esa experiencia es mi diferencia como creadora: no leo un guion sobre tu producto, lo pruebo, entiendo cómo funciona y lo muestro en pantalla como se lo explicaría a un cliente. Así tu audiencia entiende rápido qué hace y por qué le sirve.</p>
+      <div class="chips"><span data-en="Software and SaaS">Software y SaaS</span><span>Apps</span><span data-en="AI tools">Herramientas de IA</span><span>Ecommerce</span><span data-en="Design">Diseño</span></div>
     </div>
   </div>
 </section>
 
-<!-- 3. TRABAJOS -->
+<!-- 4. TRABAJOS -->
 <section class="work" id="trabajos">
   <div class="wrap">
-    <span class="label">Trabajos</span>
-    <h2>Así <span class="acc">se ve</span></h2>
+    <span class="label" data-en="Work">Trabajos</span>
+    <h2 data-en='See it <span class="acc">in action</span>'>Así <span class="acc">se ve</span></h2>
     <div class="works">
       <article class="piece">
         <div class="phone"><video src="/media/video-shopify.mp4" poster="/media/video-shopify.jpg" controls playsinline preload="none" aria-label="Video: Shopify"></video></div>
-        <div class="meta"><span class="label">N.º 01 · Demo · cámara y pantalla</span><h3>Shopify</h3><p>Lo que puedes cambiar tú misma en tu tienda: fotos, precios, productos, diseño, pedidos e inventario.</p></div>
+        <div class="meta"><span class="label" data-en="N.º 01 · Demo · camera and screen · Spanish">N.º 01 · Demo · cámara y pantalla · Español</span><h3>Shopify</h3><p data-en="What store owners can change on their own: photos, prices, products, design, orders and inventory.">Lo que puedes cambiar tú misma en tu tienda: fotos, precios, productos, diseño, pedidos e inventario.</p></div>
       </article>
       <article class="piece">
-        <div class="phone"><video src="/media/video-chatbot.mp4" poster="/media/video-chatbot.jpg" controls playsinline preload="none" aria-label="Video: Chatbot en una landing"></video></div>
-        <div class="meta"><span class="label">N.º 02 · Demo · asistente con IA</span><h3>Chatbot en una landing</h3><p>Un asistente que responde preguntas del producto y guía la cotización sin depender de WhatsApp.</p></div>
+        <div class="phone"><video src="/media/video-chatbot.mp4" poster="/media/video-chatbot.jpg" controls playsinline preload="none" aria-label="Video: Chatbot"></video></div>
+        <div class="meta"><span class="label" data-en="N.º 02 · Demo · AI assistant · Spanish">N.º 02 · Demo · asistente con IA · Español</span><h3 data-en="Chatbot on a landing page">Chatbot en una landing</h3><p data-en="An assistant that answers product questions and guides the quote without relying on WhatsApp.">Un asistente que responde preguntas del producto y guía la cotización sin depender de WhatsApp.</p></div>
       </article>
       <article class="piece">
         <div class="phone"><video src="/media/reel-checkout.mp4" poster="/media/reel-checkout.jpg" controls playsinline preload="none" aria-label="Video: Checkout"></video></div>
-        <div class="meta"><span class="label">N.º 03 · Educativo · ecommerce</span><h3>Checkout</h3><p>Por qué se abandonan los carritos antes de pagar y qué revisar en el último paso de la compra.</p></div>
+        <div class="meta"><span class="label" data-en="N.º 03 · Educational · ecommerce · Spanish">N.º 03 · Educativo · ecommerce · Español</span><h3>Checkout</h3><p data-en="Why carts get abandoned before payment and what to check in the last step of checkout.">Por qué se abandonan los carritos antes de pagar y qué revisar en el último paso de la compra.</p></div>
       </article>
       <article class="piece">
         <div class="phone"><video src="/media/reel-whatsapp.mp4" poster="/media/reel-whatsapp.jpg" controls playsinline preload="none" aria-label="Video: WhatsApp"></video></div>
-        <div class="meta"><span class="label">N.º 04 · Educativo · automatización</span><h3>WhatsApp</h3><p>La diferencia entre programar mensajes y automatizar la atención, con los costos explicados.</p></div>
+        <div class="meta"><span class="label" data-en="N.º 04 · Educational · automation · Spanish">N.º 04 · Educativo · automatización · Español</span><h3>WhatsApp</h3><p data-en="The difference between scheduling messages and automating customer service, with costs explained.">La diferencia entre programar mensajes y automatizar la atención, con los costos explicados.</p></div>
       </article>
       <article class="piece">
-        <div class="phone"><video src="/media/reel-ia.mp4" poster="/media/reel-ia.jpg" controls playsinline preload="none" aria-label="Video: La IA no falla"></video></div>
-        <div class="meta"><span class="label">N.º 05 · Opinión · inteligencia artificial</span><h3>La IA no falla</h3><p>Por qué el reto no es la herramienta: primero el proceso, después la tecnología.</p></div>
+        <div class="phone"><video src="/media/reel-ia.mp4" poster="/media/reel-ia.jpg" controls playsinline preload="none" aria-label="Video: IA"></video></div>
+        <div class="meta"><span class="label" data-en="N.º 05 · Opinion · artificial intelligence · Spanish">N.º 05 · Opinión · inteligencia artificial · Español</span><h3 data-en="AI doesn’t fail">La IA no falla</h3><p data-en="The real challenge isn’t the tool: process first, technology second.">Por qué el reto no es la herramienta: primero el proceso, después la tecnología.</p></div>
       </article>
       <article class="piece">
-        <div class="phone"><video src="/media/reel-diseno.mp4" poster="/media/reel-diseno.jpg" controls playsinline preload="none" aria-label="Video: Diseño antes de programar"></video></div>
-        <div class="meta"><span class="label">N.º 06 · Educativo · desarrollo web</span><h3>Diseño antes de programar</h3><p>Cómo aprobar el diseño de una página antes de programarla para que no haya sorpresas.</p></div>
+        <div class="phone"><video src="/media/reel-diseno.mp4" poster="/media/reel-diseno.jpg" controls playsinline preload="none" aria-label="Video: Diseño"></video></div>
+        <div class="meta"><span class="label" data-en="N.º 06 · Educational · web development · Spanish">N.º 06 · Educativo · desarrollo web · Español</span><h3 data-en="Design before code">Diseño antes de programar</h3><p data-en="How to approve a page design before it’s built, so there are no surprises.">Cómo aprobar el diseño de una página antes de programarla para que no haya sorpresas.</p></div>
       </article>
     </div>
-    <p class="disclaimer">Las muestras son contenido propio, creado para mis cuentas y este portafolio. No son campañas pagadas por las marcas que aparecen en ellas.</p>
+    <p class="disclaimer" data-en="These samples are my own content, created for my accounts and this portfolio. They are not paid campaigns by the brands shown.">Las muestras son contenido propio, creado para mis cuentas y este portafolio. No son campañas pagadas por las marcas que aparecen en ellas.</p>
   </div>
 </section>
 
-<!-- 4. SERVICIOS -->
+<!-- 5. SERVICIOS -->
 <section id="servicios">
   <div class="wrap">
-    <span class="label">Servicios</span>
-    <h2>Lo que <span class="acc">hago</span></h2>
+    <span class="label" data-en="Services">Servicios</span>
+    <h2 data-en='What <span class="acc">I do</span>'>Lo que <span class="acc">hago</span></h2>
     <div class="flist">
-      <div class="frow"><span class="n">01</span><h3>Demo de producto</h3><p>Grabación de pantalla con mi voz o a cámara: qué hace la herramienta y cómo se usa, en 30 a 60 segundos.</p></div>
-      <div class="frow"><span class="n">02</span><h3>Problema y solución</h3><p>Empieza con una situación real del negocio y termina con tu producto resolviéndola. Ideal para anuncios.</p></div>
-      <div class="frow"><span class="n">03</span><h3>Tutorial y onboarding</h3><p>Videos paso a paso para que los nuevos usuarios activen tu herramienta sin escribirle a soporte.</p></div>
-      <div class="frow"><span class="n">04</span><h3>Cuenta desde cero <span class="new">Nuevo</span></h3><p>Creo y publico contenido todos los días en una cuenta nueva de tu marca en TikTok o Instagram, para que crezca con videos hechos para ese canal.</p></div>
+      <div class="frow"><span class="n">01</span><h3 data-en="Product demo">Demo de producto</h3><p data-en="Screen recording with my voice or on camera: what the tool does and how to use it, in 30 to 60 seconds.">Grabación de pantalla con mi voz o a cámara: qué hace la herramienta y cómo se usa, en 30 a 60 segundos.</p></div>
+      <div class="frow"><span class="n">02</span><h3 data-en="Problem and solution">Problema y solución</h3><p data-en="It starts with a real business situation and ends with your product solving it. Great for ads.">Empieza con una situación real del negocio y termina con tu producto resolviéndola. Ideal para anuncios.</p></div>
+      <div class="frow"><span class="n">03</span><h3 data-en="Tutorial and onboarding">Tutorial y onboarding</h3><p data-en="Step-by-step videos that help new users get started with your tool without contacting support.">Videos paso a paso para que los nuevos usuarios activen tu herramienta sin escribirle a soporte.</p></div>
+      <div class="frow"><span class="n">04</span><h3 data-en='Account from scratch <span class="new">New</span>'>Cuenta desde cero <span class="new">Nuevo</span></h3><p data-en="I create and post content every day on a new TikTok or Instagram account for your brand, with videos made for that channel.">Creo y publico contenido todos los días en una cuenta nueva de tu marca en TikTok o Instagram, para que crezca con videos hechos para ese canal.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 5. POR QUÉ CONMIGO -->
+<!-- 6. POR QUÉ CONMIGO -->
 <section style="background:var(--blanco)">
   <div class="wrap">
-    <span class="label">Por qué conmigo</span>
-    <h2>Menos guion leído, más <span class="acc">producto real</span></h2>
+    <span class="label" data-en="Why me">Por qué conmigo</span>
+    <h2 data-en='Less script reading, more <span class="acc">real product</span>'>Menos guion leído, más <span class="acc">producto real</span></h2>
     <div class="why">
-      <div><div class="n">01</div><h3>Criterio técnico</h3><p>Trabajo con tecnología todos los días. Entiendo tu producto y lo explico sin errores.</p></div>
-      <div><div class="n">02</div><h3>Demostración real</h3><p>Muestro el uso del producto en pantalla: el paso a paso, el resultado y el momento en que se entiende el valor.</p></div>
-      <div><div class="n">03</div><h3>Español cercano</h3><p>Contenido para emprendedores y pymes hispanohablantes, con subtítulos y edición vertical lista para publicar o pautar.</p></div>
+      <div><div class="n">01</div><h3 data-en="Technical judgment">Criterio técnico</h3><p data-en="I work with technology every day. I understand your product and explain it accurately.">Trabajo con tecnología todos los días. Entiendo tu producto y lo explico sin errores.</p></div>
+      <div><div class="n">02</div><h3 data-en="Real demonstration">Demostración real</h3><p data-en="I show the product in use on screen: the steps, the result and the moment its value clicks.">Muestro el uso del producto en pantalla: el paso a paso, el resultado y el momento en que se entiende el valor.</p></div>
+      <div><div class="n">03</div><h3 data-en="Spanish and English">Español e inglés</h3><p data-en="Natural Spanish for Latin American audiences, plus English content from an agreed script. Subtitled, vertical and ready to post or run as ads.">Español cercano para audiencias hispanohablantes y contenido en inglés con guion acordado. Con subtítulos y edición vertical, listo para publicar o pautar.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 6. CÓMO TRABAJAMOS -->
+<!-- 7. CÓMO TRABAJAMOS -->
 <section class="proc" id="como-trabajamos">
   <div class="wrap">
-    <span class="label">Cómo trabajamos</span>
-    <h2>Cuatro <span class="acc">pasos</span></h2>
+    <span class="label" data-en="How we work">Cómo trabajamos</span>
+    <h2 data-en='Four <span class="acc">steps</span>'>Cuatro <span class="acc">pasos</span></h2>
     <div class="steps">
-      <div class="step"><div class="big">1</div><h3>Brief</h3><p>Me cuentas el producto, el público y el objetivo del video.</p></div>
-      <div class="step"><div class="big">2</div><h3>Acceso</h3><p>Pruebo la herramienta y te propongo el guion.</p></div>
-      <div class="step"><div class="big">3</div><h3>Grabación</h3><p>Grabo, edito y te envío el video para revisión.</p></div>
-      <div class="step"><div class="big">4</div><h3>Entrega</h3><p>Archivos finales sin marca de agua, listos para publicar.</p></div>
+      <div class="step"><div class="big">1</div><h3>Brief</h3><p data-en="You tell me about the product, the audience and the goal of the video.">Me cuentas el producto, el público y el objetivo del video.</p></div>
+      <div class="step"><div class="big">2</div><h3 data-en="Access">Acceso</h3><p data-en="I try the tool and propose the script.">Pruebo la herramienta y te propongo el guion.</p></div>
+      <div class="step"><div class="big">3</div><h3 data-en="Recording">Grabación</h3><p data-en="I record, edit and send you the video for review.">Grabo, edito y te envío el video para revisión.</p></div>
+      <div class="step"><div class="big">4</div><h3 data-en="Delivery">Entrega</h3><p data-en="Final files with no watermark, ready to post.">Archivos finales sin marca de agua, listos para publicar.</p></div>
     </div>
   </div>
 </section>
 
-<!-- 7. CONTACTO -->
+<!-- 8. CONTACTO -->
 <section class="contact" id="contacto">
   <div class="wrap grid">
     <div class="intro">
       <div class="photo cphoto"><img src="/media/anyely-contacto.jpg" alt="Anyely Huelgos" width="800" height="1000" loading="lazy"></div>
-      <span class="label" style="color:var(--rosa)">Trabajemos juntos</span>
-      <h2>¿Hacemos el <span class="acc">primer video</span>?</h2>
-      <p>Déjame tus datos y lo que quieres mostrar. Te escribo con una propuesta y mis tarifas.</p>
+      <span class="label" style="color:var(--rosa)" data-en="Let’s work together">Trabajemos juntos</span>
+      <h2 data-en='Shall we make the <span class="acc">first video</span>?'>¿Hacemos el <span class="acc">primer video</span>?</h2>
+      <p data-en="Leave your details and what you want to show. I’ll reply with a proposal and my rates.">Déjame tus datos y lo que quieres mostrar. Te escribo con una propuesta y mis tarifas.</p>
+      <p class="mail"><span data-en="Or email me:">O escríbeme a</span> <a href="mailto:anyelyhuelgosugc@gmail.com">anyelyhuelgosugc@gmail.com</a></p>
       <div class="socials">
         <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a>
         <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a>
@@ -157,27 +178,28 @@
     </div>
     <form name="contacto-ugc" method="POST" action="/gracias/" data-netlify="true" netlify-honeypot="sitio-web">
       <input type="hidden" name="form-name" value="contacto-ugc">
+      <input type="hidden" name="idioma" value="es" id="idioma">
       <p class="hidden"><label>No llenar: <input name="sitio-web"></label></p>
       <div class="row">
-        <div><label for="nombre">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required></div>
-        <div><label for="marca">Marca o empresa</label><input id="marca" name="marca" autocomplete="organization" required></div>
+        <div><label for="nombre" data-en="Name">Nombre</label><input id="nombre" name="nombre" autocomplete="name" required></div>
+        <div><label for="marca" data-en="Brand or company">Marca o empresa</label><input id="marca" name="marca" autocomplete="organization" required></div>
       </div>
       <div class="row">
-        <div><label for="correo">Correo</label><input id="correo" name="correo" type="email" autocomplete="email" required></div>
-        <div><label for="whatsapp">WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel"></div>
+        <div><label for="correo" data-en="Email">Correo</label><input id="correo" name="correo" type="email" autocomplete="email" required></div>
+        <div><label for="whatsapp" data-en="WhatsApp (optional)">WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel"></div>
       </div>
-      <label for="interes">¿Qué te interesa?</label>
+      <label for="interes" data-en="What are you interested in?">¿Qué te interesa?</label>
       <select id="interes" name="interes" required>
-        <option value="">Elige una opción</option>
-        <option>Un video UGC</option>
-        <option>Paquete de varios videos</option>
-        <option>Cuenta desde cero</option>
-        <option>Todavía no sé, quiero asesoría</option>
+        <option value="" data-en="Choose an option">Elige una opción</option>
+        <option value="Un video UGC" data-en="One UGC video">Un video UGC</option>
+        <option value="Paquete de varios videos" data-en="A package of several videos">Paquete de varios videos</option>
+        <option value="Cuenta desde cero" data-en="Account from scratch">Cuenta desde cero</option>
+        <option value="Todavía no sé" data-en="Not sure yet, I’d like advice">Todavía no sé, quiero asesoría</option>
       </select>
-      <label for="mensaje">Cuéntame del producto</label>
-      <textarea id="mensaje" name="mensaje" placeholder="Qué es, a quién le vendes y qué quieres lograr con el video"></textarea>
-      <label class="check"><input type="checkbox" name="autorizo-datos" value="si" required> Autorizo que Anyely Huelgos use estos datos solo para contactarme sobre esta solicitud.</label>
-      <button class="btn" type="submit">Enviar</button>
+      <label for="mensaje" data-en="Tell me about the product">Cuéntame del producto</label>
+      <textarea id="mensaje" name="mensaje" placeholder="Qué es, a quién le vendes y qué quieres lograr con el video" data-en-ph="What it is, who it’s for and what you want the video to achieve"></textarea>
+      <label class="check"><input type="checkbox" name="autorizo-datos" value="si" required> <span data-en="I authorize Anyely Huelgos to use this information only to contact me about this request.">Autorizo que Anyely Huelgos use estos datos solo para contactarme sobre esta solicitud.</span></label>
+      <button class="btn" type="submit" data-en="Send">Enviar</button>
     </form>
   </div>
 </section>
@@ -185,9 +207,10 @@
 
 <footer>
   <div class="wrap">
-    <span>Anyely Huelgos · Creadora de contenido tech</span>
-    <span>Colombia · <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a></span>
+    <span data-en="Anyely Huelgos · Tech content creator">Anyely Huelgos · Creadora de contenido tech</span>
+    <span>Colombia · <a href="mailto:anyelyhuelgosugc@gmail.com">anyelyhuelgosugc@gmail.com</a> · <a href="https://www.instagram.com/anyelyhuelgos.dev/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.tiktok.com/@anyely.ugc" target="_blank" rel="noopener">TikTok</a></span>
   </div>
 </footer>
+<script src="/assets/lang.js"></script>
 </body>
 </html>
